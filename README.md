@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shopora — Production-Style Full-Stack E-Commerce Platform
 
 **Shopora** is a complete, production-style full-stack e-commerce web application built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS v4**, **Prisma ORM** (PostgreSQL & SQLite switchable), **Auth.js v5**, **Stripe Checkout**, **TanStack Query**, **Framer Motion**, and **Recharts**.
@@ -199,3 +200,7 @@ npm run build       # Production Next.js build
 npm test            # Vitest unit tests (pricing, coupons, currency)
 npm run test:e2e    # Playwright E2E suite
 ```
+=======
+# E-commerce-Full-Stack
+Shopora is a full-stack e-commerce application built with Next.js 15, TypeScript, Tailwind CSS, and Prisma. It features secure authentication, product search and filters, persistent carts, coupon management, Stripe/Razorpay payments, product reviews, invoices, and an admin dashboard with analytics and CSV exports.
+>>>>>>> 4ae94af714263ec17b33bb5edf98cd27d6fc7585
